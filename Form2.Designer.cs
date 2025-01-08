@@ -28,14 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form2));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.mnuHome = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuSystem = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuLogout = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuChangepass = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuSupport = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuConnect = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuProfile = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuManage = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuManagestaff = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuManagestudent = new System.Windows.Forms.ToolStripMenuItem();
@@ -43,19 +40,17 @@
             this.mnuQLAccount = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuNotification = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuPayfeestaff = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuStudent = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuPayroom = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuPaywater = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuOpinion = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuSignup = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuQLRoom = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuPhanPhong = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuSupportStudent = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuStaff = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuStatus = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuFinancestatistic = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuStatisticalroom = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuNews = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuOpinion = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuSignuproom = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuRoom = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuStatusroom = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuDiagram = new System.Windows.Forms.ToolStripMenuItem();
+            this.mnuNews = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripContainer1 = new System.Windows.Forms.ToolStripContainer();
             this.toolStripContainer2 = new System.Windows.Forms.ToolStripContainer();
             this.toolStripContainer3 = new System.Windows.Forms.ToolStripContainer();
@@ -82,13 +77,11 @@
             this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnuHome,
             this.mnuSystem,
             this.mnuManage,
-            this.mnuStudent,
             this.mnuStaff,
-            this.mnuNews,
-            this.mnuRoom});
+            this.mnuRoom,
+            this.mnuNews});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Padding = new System.Windows.Forms.Padding(5);
@@ -97,70 +90,38 @@
             this.menuStrip1.Text = "menuStrip1";
             this.menuStrip1.ItemClicked += new System.Windows.Forms.ToolStripItemClickedEventHandler(this.menuStrip1_ItemClicked);
             // 
-            // mnuHome
-            // 
-            this.mnuHome.BackColor = System.Drawing.Color.Silver;
-            this.mnuHome.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mnuHome.ForeColor = System.Drawing.Color.Black;
-            this.mnuHome.ImageTransparentColor = System.Drawing.Color.DarkKhaki;
-            this.mnuHome.Name = "mnuHome";
-            this.mnuHome.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuHome.Size = new System.Drawing.Size(132, 54);
-            this.mnuHome.Text = "Trang Chủ";
-            this.mnuHome.Click += new System.EventHandler(this.mnuQlAccount_Click_1);
-            // 
             // mnuSystem
             // 
             this.mnuSystem.BackColor = System.Drawing.Color.Silver;
             this.mnuSystem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuLogout,
-            this.mnuChangepass,
-            this.mnuSupport,
-            this.mnuConnect,
-            this.mnuProfile});
+            this.mnuChangepass});
             this.mnuSystem.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.mnuSystem.ForeColor = System.Drawing.Color.Black;
+            this.mnuSystem.Image = ((System.Drawing.Image)(resources.GetObject("mnuSystem.Image")));
             this.mnuSystem.Name = "mnuSystem";
             this.mnuSystem.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuSystem.Size = new System.Drawing.Size(128, 54);
+            this.mnuSystem.Size = new System.Drawing.Size(152, 54);
             this.mnuSystem.Text = "Hệ Thống";
             this.mnuSystem.Click += new System.EventHandler(this.hỗTrợSinhViênToolStripMenuItem_Click);
             // 
             // mnuLogout
             // 
             this.mnuLogout.BackColor = System.Drawing.Color.Silver;
+            this.mnuLogout.Image = ((System.Drawing.Image)(resources.GetObject("mnuLogout.Image")));
             this.mnuLogout.Name = "mnuLogout";
-            this.mnuLogout.Size = new System.Drawing.Size(261, 38);
+            this.mnuLogout.Size = new System.Drawing.Size(270, 38);
             this.mnuLogout.Text = "Đăng xuất";
-            this.mnuLogout.Click += new System.EventHandler(this.mnuComment_Click);
+            this.mnuLogout.Click += new System.EventHandler(this.mnuLogout_Click);
             // 
             // mnuChangepass
             // 
             this.mnuChangepass.BackColor = System.Drawing.Color.Silver;
+            this.mnuChangepass.Image = ((System.Drawing.Image)(resources.GetObject("mnuChangepass.Image")));
             this.mnuChangepass.Name = "mnuChangepass";
-            this.mnuChangepass.Size = new System.Drawing.Size(261, 38);
+            this.mnuChangepass.Size = new System.Drawing.Size(254, 38);
             this.mnuChangepass.Text = "Đổi mật khẩu";
-            // 
-            // mnuSupport
-            // 
-            this.mnuSupport.BackColor = System.Drawing.Color.Silver;
-            this.mnuSupport.Name = "mnuSupport";
-            this.mnuSupport.Size = new System.Drawing.Size(261, 38);
-            this.mnuSupport.Text = "Trợ giúp";
-            // 
-            // mnuConnect
-            // 
-            this.mnuConnect.BackColor = System.Drawing.Color.Silver;
-            this.mnuConnect.Name = "mnuConnect";
-            this.mnuConnect.Size = new System.Drawing.Size(261, 38);
-            this.mnuConnect.Text = "Liên hệ";
-            // 
-            // mnuProfile
-            // 
-            this.mnuProfile.BackColor = System.Drawing.Color.Silver;
-            this.mnuProfile.Name = "mnuProfile";
-            this.mnuProfile.Size = new System.Drawing.Size(261, 38);
-            this.mnuProfile.Text = "Trang cá nhân";
+            this.mnuChangepass.Click += new System.EventHandler(this.mnuChangepass_Click);
             // 
             // mnuManage
             // 
@@ -170,17 +131,22 @@
             this.mnuManagestudent,
             this.mnuQLAccount,
             this.mnuNotification,
-            this.mnuPayfeestaff});
+            this.mnuPayfeestaff,
+            this.mnuQLRoom,
+            this.mnuSupportStudent});
             this.mnuManage.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.mnuManage.ForeColor = System.Drawing.Color.Black;
+            this.mnuManage.Image = ((System.Drawing.Image)(resources.GetObject("mnuManage.Image")));
             this.mnuManage.Name = "mnuManage";
             this.mnuManage.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuManage.Size = new System.Drawing.Size(221, 54);
+            this.mnuManage.Size = new System.Drawing.Size(245, 54);
             this.mnuManage.Text = "Danh Mục Quản Lý";
+            this.mnuManage.Click += new System.EventHandler(this.mnuManage_Click);
             // 
             // mnuManagestaff
             // 
-            this.mnuManagestaff.BackColor = System.Drawing.Color.DarkKhaki;
+            this.mnuManagestaff.BackColor = System.Drawing.Color.Silver;
+            this.mnuManagestaff.Image = ((System.Drawing.Image)(resources.GetObject("mnuManagestaff.Image")));
             this.mnuManagestaff.Name = "mnuManagestaff";
             this.mnuManagestaff.Size = new System.Drawing.Size(450, 38);
             this.mnuManagestaff.Text = "Quản Lý Nhân Viên";
@@ -188,9 +154,10 @@
             // 
             // mnuManagestudent
             // 
-            this.mnuManagestudent.BackColor = System.Drawing.Color.DarkKhaki;
+            this.mnuManagestudent.BackColor = System.Drawing.Color.Silver;
             this.mnuManagestudent.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuConfirm});
+            this.mnuManagestudent.Image = ((System.Drawing.Image)(resources.GetObject("mnuManagestudent.Image")));
             this.mnuManagestudent.Name = "mnuManagestudent";
             this.mnuManagestudent.Size = new System.Drawing.Size(450, 38);
             this.mnuManagestudent.Text = "Quản Lý Sinh Viên";
@@ -205,7 +172,8 @@
             // 
             // mnuQLAccount
             // 
-            this.mnuQLAccount.BackColor = System.Drawing.Color.DarkKhaki;
+            this.mnuQLAccount.BackColor = System.Drawing.Color.Silver;
+            this.mnuQLAccount.Image = ((System.Drawing.Image)(resources.GetObject("mnuQLAccount.Image")));
             this.mnuQLAccount.Name = "mnuQLAccount";
             this.mnuQLAccount.Size = new System.Drawing.Size(450, 38);
             this.mnuQLAccount.Text = "Quản lý Tài Khoản";
@@ -213,105 +181,90 @@
             // 
             // mnuNotification
             // 
+            this.mnuNotification.BackColor = System.Drawing.Color.Silver;
+            this.mnuNotification.Image = ((System.Drawing.Image)(resources.GetObject("mnuNotification.Image")));
             this.mnuNotification.Name = "mnuNotification";
             this.mnuNotification.Size = new System.Drawing.Size(450, 38);
             this.mnuNotification.Text = "Thông báo ";
+            this.mnuNotification.Click += new System.EventHandler(this.mnuNotification_Click);
             // 
             // mnuPayfeestaff
             // 
+            this.mnuPayfeestaff.BackColor = System.Drawing.Color.Silver;
+            this.mnuPayfeestaff.Image = ((System.Drawing.Image)(resources.GetObject("mnuPayfeestaff.Image")));
             this.mnuPayfeestaff.Name = "mnuPayfeestaff";
             this.mnuPayfeestaff.Size = new System.Drawing.Size(450, 38);
             this.mnuPayfeestaff.Text = "Thanh toán lương cho nhân viên";
             this.mnuPayfeestaff.Click += new System.EventHandler(this.mnuPayfeestaff_Click);
             // 
-            // mnuStudent
+            // mnuQLRoom
             // 
-            this.mnuStudent.BackColor = System.Drawing.Color.Silver;
-            this.mnuStudent.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnuPayroom,
-            this.mnuPaywater,
-            this.mnuOpinion,
-            this.mnuSignup});
-            this.mnuStudent.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mnuStudent.ForeColor = System.Drawing.Color.Black;
-            this.mnuStudent.Name = "mnuStudent";
-            this.mnuStudent.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuStudent.Size = new System.Drawing.Size(234, 54);
-            this.mnuStudent.Text = "Danh Mục Sinh Viên";
+            this.mnuQLRoom.BackColor = System.Drawing.Color.Silver;
+            this.mnuQLRoom.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.mnuPhanPhong});
+            this.mnuQLRoom.Image = ((System.Drawing.Image)(resources.GetObject("mnuQLRoom.Image")));
+            this.mnuQLRoom.Name = "mnuQLRoom";
+            this.mnuQLRoom.Size = new System.Drawing.Size(450, 38);
+            this.mnuQLRoom.Text = "Quản Lý Phòng";
+            this.mnuQLRoom.Click += new System.EventHandler(this.mnuQLRoom_Click_1);
             // 
-            // mnuPayroom
+            // mnuPhanPhong
             // 
-            this.mnuPayroom.BackColor = System.Drawing.Color.DarkKhaki;
-            this.mnuPayroom.Name = "mnuPayroom";
-            this.mnuPayroom.Size = new System.Drawing.Size(434, 38);
-            this.mnuPayroom.Text = "Thanh toán phí thuê phòng";
+            this.mnuPhanPhong.Name = "mnuPhanPhong";
+            this.mnuPhanPhong.Size = new System.Drawing.Size(241, 38);
+            this.mnuPhanPhong.Text = "Phân phòng";
+            this.mnuPhanPhong.Click += new System.EventHandler(this.mnuPhanPhong_Click);
             // 
-            // mnuPaywater
+            // mnuSupportStudent
             // 
-            this.mnuPaywater.BackColor = System.Drawing.Color.DarkKhaki;
-            this.mnuPaywater.Name = "mnuPaywater";
-            this.mnuPaywater.Size = new System.Drawing.Size(434, 38);
-            this.mnuPaywater.Text = "Thanh toán hóa đơn điện nước";
-            // 
-            // mnuOpinion
-            // 
-            this.mnuOpinion.Name = "mnuOpinion";
-            this.mnuOpinion.Size = new System.Drawing.Size(434, 38);
-            this.mnuOpinion.Text = "Thêm ý kiến / phản hồi";
-            // 
-            // mnuSignup
-            // 
-            this.mnuSignup.Name = "mnuSignup";
-            this.mnuSignup.Size = new System.Drawing.Size(434, 38);
-            this.mnuSignup.Text = "Đăng ký phòng";
-            this.mnuSignup.Click += new System.EventHandler(this.mnuSignup_Click);
+            this.mnuSupportStudent.BackColor = System.Drawing.Color.Silver;
+            this.mnuSupportStudent.Image = ((System.Drawing.Image)(resources.GetObject("mnuSupportStudent.Image")));
+            this.mnuSupportStudent.Name = "mnuSupportStudent";
+            this.mnuSupportStudent.Size = new System.Drawing.Size(450, 38);
+            this.mnuSupportStudent.Text = "Hỗ Trợ Sinh Viên";
+            this.mnuSupportStudent.Click += new System.EventHandler(this.mnuSupportStudent_Click_1);
             // 
             // mnuStaff
             // 
             this.mnuStaff.BackColor = System.Drawing.Color.Silver;
             this.mnuStaff.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnuStatus,
-            this.mnuFinancestatistic,
-            this.mnuStatisticalroom});
+            this.mnuStatisticalroom,
+            this.mnuOpinion,
+            this.mnuSignuproom});
             this.mnuStaff.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.mnuStaff.ForeColor = System.Drawing.Color.Black;
+            this.mnuStaff.Image = ((System.Drawing.Image)(resources.GetObject("mnuStaff.Image")));
             this.mnuStaff.Name = "mnuStaff";
             this.mnuStaff.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuStaff.Size = new System.Drawing.Size(245, 54);
+            this.mnuStaff.Size = new System.Drawing.Size(269, 54);
             this.mnuStaff.Text = "Danh Mục Nhân Viên";
-            // 
-            // mnuStatus
-            // 
-            this.mnuStatus.BackColor = System.Drawing.Color.DarkKhaki;
-            this.mnuStatus.Name = "mnuStatus";
-            this.mnuStatus.Size = new System.Drawing.Size(313, 38);
-            this.mnuStatus.Text = "Báo cáo tình trạng ";
-            // 
-            // mnuFinancestatistic
-            // 
-            this.mnuFinancestatistic.BackColor = System.Drawing.Color.DarkKhaki;
-            this.mnuFinancestatistic.Name = "mnuFinancestatistic";
-            this.mnuFinancestatistic.Size = new System.Drawing.Size(313, 38);
-            this.mnuFinancestatistic.Text = "Thống kê tài chính";
             // 
             // mnuStatisticalroom
             // 
-            this.mnuStatisticalroom.BackColor = System.Drawing.Color.DarkKhaki;
+            this.mnuStatisticalroom.BackColor = System.Drawing.Color.Silver;
+            this.mnuStatisticalroom.Image = ((System.Drawing.Image)(resources.GetObject("mnuStatisticalroom.Image")));
             this.mnuStatisticalroom.Name = "mnuStatisticalroom";
-            this.mnuStatisticalroom.Size = new System.Drawing.Size(313, 38);
-            this.mnuStatisticalroom.Text = "Thống kê phòng";
-            this.mnuStatisticalroom.Click += new System.EventHandler(this.báoCáoTìnhTrạngPhòngToolStripMenuItem_Click);
+            this.mnuStatisticalroom.Size = new System.Drawing.Size(324, 38);
+            this.mnuStatisticalroom.Text = "Thống kê phí phòng";
+            this.mnuStatisticalroom.Click += new System.EventHandler(this.mnuStatisticFeeRoom_Click);
             // 
-            // mnuNews
+            // mnuOpinion
             // 
-            this.mnuNews.BackColor = System.Drawing.Color.Silver;
-            this.mnuNews.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.mnuNews.ForeColor = System.Drawing.Color.Black;
-            this.mnuNews.Name = "mnuNews";
-            this.mnuNews.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
-            this.mnuNews.Size = new System.Drawing.Size(104, 54);
-            this.mnuNews.Text = "Tin Tức";
-            this.mnuNews.Click += new System.EventHandler(this.mnuLogout_Click);
+            this.mnuOpinion.BackColor = System.Drawing.Color.Silver;
+            this.mnuOpinion.Image = ((System.Drawing.Image)(resources.GetObject("mnuOpinion.Image")));
+            this.mnuOpinion.Name = "mnuOpinion";
+            this.mnuOpinion.Size = new System.Drawing.Size(324, 38);
+            this.mnuOpinion.Text = "Ý kiến từ sinh viên";
+            this.mnuOpinion.Click += new System.EventHandler(this.mnuOpinion_Click);
+            // 
+            // mnuSignuproom
+            // 
+            this.mnuSignuproom.BackColor = System.Drawing.Color.Silver;
+            this.mnuSignuproom.Image = ((System.Drawing.Image)(resources.GetObject("mnuSignuproom.Image")));
+            this.mnuSignuproom.Name = "mnuSignuproom";
+            this.mnuSignuproom.Size = new System.Drawing.Size(324, 38);
+            this.mnuSignuproom.Text = "Đăng ký phòng";
+            this.mnuSignuproom.Click += new System.EventHandler(this.mnuSignuproom_Click);
             // 
             // mnuRoom
             // 
@@ -320,21 +273,40 @@
             this.mnuStatusroom,
             this.mnuDiagram});
             this.mnuRoom.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.mnuRoom.Image = ((System.Drawing.Image)(resources.GetObject("mnuRoom.Image")));
             this.mnuRoom.Name = "mnuRoom";
-            this.mnuRoom.Size = new System.Drawing.Size(207, 54);
+            this.mnuRoom.Size = new System.Drawing.Size(231, 54);
             this.mnuRoom.Text = "Danh Mục Phòng";
             // 
             // mnuStatusroom
             // 
+            this.mnuStatusroom.BackColor = System.Drawing.Color.Silver;
+            this.mnuStatusroom.Image = ((System.Drawing.Image)(resources.GetObject("mnuStatusroom.Image")));
             this.mnuStatusroom.Name = "mnuStatusroom";
             this.mnuStatusroom.Size = new System.Drawing.Size(297, 38);
             this.mnuStatusroom.Text = "Tình trạng phòng";
+            this.mnuStatusroom.Click += new System.EventHandler(this.mnuStatusroom_Click);
             // 
             // mnuDiagram
             // 
+            this.mnuDiagram.BackColor = System.Drawing.Color.Silver;
+            this.mnuDiagram.Image = ((System.Drawing.Image)(resources.GetObject("mnuDiagram.Image")));
             this.mnuDiagram.Name = "mnuDiagram";
             this.mnuDiagram.Size = new System.Drawing.Size(297, 38);
             this.mnuDiagram.Text = "Sơ đồ phòng";
+            this.mnuDiagram.Click += new System.EventHandler(this.mnuDiagram_Click);
+            // 
+            // mnuNews
+            // 
+            this.mnuNews.BackColor = System.Drawing.Color.Silver;
+            this.mnuNews.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.mnuNews.ForeColor = System.Drawing.Color.Black;
+            this.mnuNews.Image = ((System.Drawing.Image)(resources.GetObject("mnuNews.Image")));
+            this.mnuNews.Name = "mnuNews";
+            this.mnuNews.Padding = new System.Windows.Forms.Padding(6, 20, 4, 0);
+            this.mnuNews.Size = new System.Drawing.Size(128, 54);
+            this.mnuNews.Text = "Tin Tức";
+            this.mnuNews.Click += new System.EventHandler(this.mnuNews_Click);
             // 
             // toolStripContainer1
             // 
@@ -397,6 +369,7 @@
             // 
             this.toolStripContainer5.ContentPanel.Controls.Add(this.pictureBox1);
             this.toolStripContainer5.ContentPanel.Size = new System.Drawing.Size(1498, 733);
+            this.toolStripContainer5.ContentPanel.Load += new System.EventHandler(this.toolStripContainer5_ContentPanel_Load);
             this.toolStripContainer5.Dock = System.Windows.Forms.DockStyle.Fill;
             this.toolStripContainer5.Location = new System.Drawing.Point(0, 0);
             this.toolStripContainer5.Name = "toolStripContainer5";
@@ -410,7 +383,7 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Image = global::Nhom6_QuanLyKyTucXa.Properties.Resources._519d96cf_e21c_48cd_ac12_3200f4a48728;
+            this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
             this.pictureBox1.Location = new System.Drawing.Point(0, 3);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(1498, 727);
@@ -427,6 +400,7 @@
             this.Controls.Add(this.toolStripContainer4);
             this.Controls.Add(this.toolStripContainer3);
             this.Font = new System.Drawing.Font("Times New Roman", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.IsMdiContainer = true;
             this.MainMenuStrip = this.menuStrip1;
             this.Margin = new System.Windows.Forms.Padding(4);
@@ -462,34 +436,28 @@
         private System.Windows.Forms.ToolStripMenuItem mnuManagestaff;
         private System.Windows.Forms.ToolStripMenuItem mnuQLAccount;
         private System.Windows.Forms.ToolStripMenuItem mnuSystem;
-        private System.Windows.Forms.ToolStripMenuItem mnuStudent;
         private System.Windows.Forms.ToolStripMenuItem mnuStaff;
         private System.Windows.Forms.ToolStripMenuItem mnuNews;
         private System.Windows.Forms.ToolStripContainer toolStripContainer1;
         private System.Windows.Forms.ToolStripContainer toolStripContainer2;
         private System.Windows.Forms.ToolStripContainer toolStripContainer3;
-        private System.Windows.Forms.ToolStripMenuItem mnuHome;
         private System.Windows.Forms.ToolStripMenuItem mnuManagestudent;
         private System.Windows.Forms.ToolStripMenuItem mnuLogout;
         private System.Windows.Forms.ToolStripMenuItem mnuChangepass;
-        private System.Windows.Forms.ToolStripMenuItem mnuPayroom;
-        private System.Windows.Forms.ToolStripMenuItem mnuPaywater;
-        private System.Windows.Forms.ToolStripMenuItem mnuStatus;
-        private System.Windows.Forms.ToolStripMenuItem mnuFinancestatistic;
         private System.Windows.Forms.ToolStripMenuItem mnuStatisticalroom;
         private System.Windows.Forms.ToolStripContainer toolStripContainer4;
         private System.Windows.Forms.ToolStripContainer toolStripContainer5;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.ToolStripMenuItem mnuNotification;
-        private System.Windows.Forms.ToolStripMenuItem mnuSupport;
-        private System.Windows.Forms.ToolStripMenuItem mnuConnect;
-        private System.Windows.Forms.ToolStripMenuItem mnuProfile;
-        private System.Windows.Forms.ToolStripMenuItem mnuOpinion;
         private System.Windows.Forms.ToolStripMenuItem mnuRoom;
         private System.Windows.Forms.ToolStripMenuItem mnuStatusroom;
         private System.Windows.Forms.ToolStripMenuItem mnuDiagram;
         private System.Windows.Forms.ToolStripMenuItem mnuPayfeestaff;
-        private System.Windows.Forms.ToolStripMenuItem mnuSignup;
         private System.Windows.Forms.ToolStripMenuItem mnuConfirm;
+        private System.Windows.Forms.ToolStripMenuItem mnuQLRoom;
+        private System.Windows.Forms.ToolStripMenuItem mnuPhanPhong;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ToolStripMenuItem mnuOpinion;
+        private System.Windows.Forms.ToolStripMenuItem mnuSignuproom;
+        private System.Windows.Forms.ToolStripMenuItem mnuSupportStudent;
     }
 }

@@ -25,9 +25,9 @@ namespace Nhom6_QuanLyKyTucXa
                 using (SqlConnection conn = function.ConnectDB())
                 {
                     string query = "INSERT INTO SinhVien (ma_sv, ho_ten, ngay_sinh, gioi_tinh, cmnd, so_dien_thoai, dia_chi) " +
-                                   "VALUES (@ma_sv, @ho_ten, @ngay_sinh, @gioi_tinh, @cmnd, @so_dien_thoai, @dia_chi)";
+                                   "VALUES (@ma_sv, @ho_ten, @ngay_sinh, @gioi_tinh, @cmnd, @so_dien_thoai, @dia_chi)"; // chèn dữ liệu vào bảng
                     SqlCommand cmd = new SqlCommand(query, conn);
-                    cmd.Parameters.AddWithValue("@ma_sv", txtMasv.Text);
+                    cmd.Parameters.AddWithValue("@ma_sv", txtMasv.Text); // tham số được thay thế bằng các gtri ng dùng nhập vào trong các  textbox
                     cmd.Parameters.AddWithValue("@ho_ten", txtHoten.Text);
                     cmd.Parameters.AddWithValue("@ngay_sinh", txtNgaysinh.Text);
                     cmd.Parameters.AddWithValue("@gioi_tinh", txtGioitinh.Text);
@@ -35,7 +35,7 @@ namespace Nhom6_QuanLyKyTucXa
                     cmd.Parameters.AddWithValue("@so_dien_thoai", txtSDT.Text);
                     cmd.Parameters.AddWithValue("@dia_chi", txtDiachi.Text);
 
-                    cmd.ExecuteNonQuery();
+                    cmd.ExecuteNonQuery(); // thực thi câu lệnh sql khi nó không trả về gì
                 }
 
                 MessageBox.Show("Đăng ký thành công!", "Thông báo");
@@ -49,7 +49,7 @@ namespace Nhom6_QuanLyKyTucXa
 
         private void ĐkyPhong_Load(object sender, EventArgs e)
         {
-            this.Location = new Point(97, 170);
+            this.Location = new Point(97, 170); // giúp form được đặt tại 1 vị trí cụ thể là 97,170 khi mở
 
         }
     }

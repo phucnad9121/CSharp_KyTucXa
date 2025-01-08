@@ -359,8 +359,24 @@ namespace Nhom6_QuanLyKyTucXa
             }
         }
 
+        public bool IsFieldEmpty(TextBox textBox, string fieldName)
+        {
+            if (string.IsNullOrWhiteSpace(textBox.Text))
+            {
+                MessageBox.Show($"Chưa nhập {fieldName}.", "Thông Báo", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                textBox.Focus();
+                return true;
+            }
+            return false;
+        }
+
         private void btnGhi_Click(object sender, EventArgs e)
         {
+            if (IsFieldEmpty(txtMasv, "id") || IsFieldEmpty(txtHoten, "ten") || IsFieldEmpty(txtNgaysinh, "ngay sinh") ||
+            IsFieldEmpty(txtGioitinh, "gioi tinh") || IsFieldEmpty(txtCmnd, "cmnd") || IsFieldEmpty(txtSDT, "sdt") ||
+            IsFieldEmpty(txtDiachi, "dia chi")) return;
+
+
             if (txtMasv.Text == "")
             {
                 MessageBox.Show("Chưa nhập id.", "Thông Báo",
@@ -369,37 +385,37 @@ namespace Nhom6_QuanLyKyTucXa
             }
             if (txtHoten.Text == "")
             {
-                MessageBox.Show("Chưa nhập id.", "Thông Báo",
+                MessageBox.Show("Chưa nhập ten.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtHoten.Focus(); return;
             }
             if (txtNgaysinh.Text == "")
             {
-                MessageBox.Show("Chưa nhập id.", "Thông Báo",
+                MessageBox.Show("Chưa nhập ngay sinh.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtNgaysinh.Focus(); return;
             }
             if (txtGioitinh.Text == "")
             {
-                MessageBox.Show("Chưa nhập id.", "Thông Báo",
+                MessageBox.Show("Chưa nhập gioitinh.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtGioitinh.Focus(); return;
             }
             if (txtCmnd.Text == "")
             {
-                MessageBox.Show("Chưa nhập loại người dùng.", "Thông Báo",
+                MessageBox.Show("Chưa nhập cmnd.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtCmnd.Focus(); return;
             }
             if (txtSDT.Text == "")
             {
-                MessageBox.Show("Chưa nhập ngày sinh.", "Thông Báo",
+                MessageBox.Show("Chưa nhập sdt.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtSDT.Focus(); return;
             }
             if (txtDiachi.Text == "")
             {
-                MessageBox.Show("Chưa nhập điểm.", "Thông Báo",
+                MessageBox.Show("Chưa nhập đia chi.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtDiachi.Focus(); return;
             }
@@ -423,7 +439,7 @@ namespace Nhom6_QuanLyKyTucXa
             if (ktThem == true)
                 sql = "insert into SinhVien(ma_sv,ho_ten,ngay_sinh,gioi_tinh,cmnd,so_dien_thoai,dia_chi) values(N'" + txtMasv.Text + "',N'" + txtHoten.Text + "',N'" + txtNgaysinh.Text + "',N'" + txtGioitinh.Text + "',N'" + txtCmnd.Text + "',N'" + txtSDT.Text + "',N'" + txtDiachi.Text + "')";
             else
-                sql = "update SinhVien set ma_sv=N'" + txtMasv.Text + "' ho_ten=N'" + txtHoten.Text + "' ngay_sinh=N'" + txtNgaysinh.Text + "' gioi_tinh=N'" + txtGioitinh.Text + "', cmnd=N'" + txtCmnd.Text + "', so_dien_thoai=N'" + txtSDT.Text + "', dia_chi=N'" + txtDiachi.Text + "' where ma_sv=N'" + macu + "'";
+                sql = "update SinhVien set ma_sv=N'" + txtMasv.Text + "', ho_ten=N'" + txtHoten.Text + "', ngay_sinh=N'" + txtNgaysinh.Text + "', gioi_tinh=N'" + txtGioitinh.Text + "', cmnd=N'" + txtCmnd.Text + "', so_dien_thoai=N'" + txtSDT.Text + "', dia_chi=N'" + txtDiachi.Text + "' where ma_sv=N'" + macu + "'";
             if (conn.State != ConnectionState.Open) conn.Open();
 
             SqlCommand cmd = new SqlCommand(sql, conn);
@@ -465,8 +481,8 @@ namespace Nhom6_QuanLyKyTucXa
         {
             try
             {
-                sql = @"SELECT * FROM NhanVien 
-                WHERE nv_id LIKE N'%" + keyword + @"%' 
+                sql = @"SELECT * FROM SinhVien 
+                WHERE ma_sv LIKE N'%" + keyword + @"%' 
                    OR ho_ten LIKE N'%" + keyword + @"%' 
                    OR ngay_sinh LIKE N'%" + keyword + @"%'
                    OR gioi_tinh LIKE N'%" + keyword + @"%'
@@ -499,5 +515,7 @@ namespace Nhom6_QuanLyKyTucXa
             }
             TimKiem(keyword);
         }
+
+        
     }
 }

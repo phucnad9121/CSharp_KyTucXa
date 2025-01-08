@@ -8,6 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.ListView;
 //using Microsoft.Office.Interop.Excel;
 
 namespace Nhom6_QuanLyKyTucXa
@@ -82,32 +83,28 @@ namespace Nhom6_QuanLyKyTucXa
 
             Microsoft.Office.Interop.Excel.Range cl1 = oSheet.get_Range("A3", "A3");
 
-            cl1.Value2 = "tài khoản id";
+            cl1.Value2 = "Email";
 
             cl1.ColumnWidth = 12;
 
             Microsoft.Office.Interop.Excel.Range cl2 = oSheet.get_Range("B3", "B3");
 
-            cl2.Value2 = "người dùng id";
+            cl2.Value2 = "loại người dùng";
 
             cl2.ColumnWidth = 25.0;
 
             Microsoft.Office.Interop.Excel.Range cl3 = oSheet.get_Range("C3", "C3");
 
-            cl3.Value2 = "loại người dùng";
+            cl3.Value2 = "username";
             cl3.ColumnWidth = 20.0;
 
             Microsoft.Office.Interop.Excel.Range cl4 = oSheet.get_Range("D3", "D3");
 
-            cl4.Value2 = "username";
+            cl4.Value2 = "Password";
 
             cl4.ColumnWidth = 10.5;
 
-            Microsoft.Office.Interop.Excel.Range cl5 = oSheet.get_Range("E3", "E3");
-
-            cl5.Value2 = "Password";
-
-            cl5.ColumnWidth = 20.5;
+ 
 
             //Microsoft.Office.Interop.Excel.Range cl6 = oSheet.get_Range("F3", "F3");
 
@@ -121,7 +118,7 @@ namespace Nhom6_QuanLyKyTucXa
 
             //cl7.ColumnWidth = 13.5;
 
-            Microsoft.Office.Interop.Excel.Range rowHead = oSheet.get_Range("A3", "E3");
+            Microsoft.Office.Interop.Excel.Range rowHead = oSheet.get_Range("A3", "D3");
 
             rowHead.Font.Bold = true;
 
@@ -195,37 +192,34 @@ namespace Nhom6_QuanLyKyTucXa
         private void btnThongKe_Click(object sender, EventArgs e)
         {
             System.Data.DataTable dateTable = new System.Data.DataTable();
-            DataColumn col1 = new DataColumn("taikhoanid");
-            DataColumn col2 = new DataColumn("nguoidungid");
-            DataColumn col3 = new DataColumn("loainguoidung");
-            DataColumn col4 = new DataColumn("username");
-            DataColumn col5 = new DataColumn("password");
+            DataColumn col1 = new DataColumn("nguoidungid");
+            DataColumn col2 = new DataColumn("loainguoidung");
+            DataColumn col3 = new DataColumn("username");
+            DataColumn col4 = new DataColumn("password");
 
             dateTable.Columns.Add(col1);
             dateTable.Columns.Add(col2);
             dateTable.Columns.Add(col3);
             dateTable.Columns.Add(col4);
-            dateTable.Columns.Add(col5);
             
            
                 foreach (DataGridViewRow dgvRow in dgvAccount.Rows)
                 {
                 if (!dgvRow.IsNewRow && dgvRow.Cells[0].Value != null)
                     {
+
                     DataRow dtrow = dateTable.NewRow();
 
                     dtrow[0] = dgvRow.Cells[0].Value;
                     dtrow[1] = dgvRow.Cells[1].Value;
                     dtrow[2] = dgvRow.Cells[2].Value;
                     dtrow[3] = dgvRow.Cells[3].Value;
-                    dtrow[4] = dgvRow.Cells[4].Value;
-
                     dateTable.Rows.Add(dtrow);
                     }
                 }
 
                 ExportFile(dateTable, "Danh sach", "DANH SÁCH TÀI KHOẢN ");
-            
+                
 
         }
 
@@ -241,8 +235,7 @@ namespace Nhom6_QuanLyKyTucXa
         public void KhoaMo(bool b)
         {
             dgvAccount.Enabled = b;
-            txtTaikhoanid.ReadOnly = b;
-            txtNguoidungid.ReadOnly = b;
+            txtEmail.ReadOnly = b;
             txtLoainguoidung.ReadOnly = b;
             txtUsername.ReadOnly = b;
             txtPassword.ReadOnly = b;
@@ -290,11 +283,11 @@ namespace Nhom6_QuanLyKyTucXa
                     {
                         vt = e;
                         DataGridViewRow row = dgvAccount.Rows[e.RowIndex];
-                        txtTaikhoanid.Text = row.Cells[0].Value.ToString();
-                        txtNguoidungid.Text = row.Cells[1].Value.ToString();
-                        txtLoainguoidung.Text = row.Cells[2].Value.ToString();
-                        txtUsername.Text = row.Cells[3].Value.ToString();
-                        txtPassword.Text = row.Cells[4].Value.ToString();
+                        //txtTaikhoanid.Text = row.Cells[0].Value.ToString();
+                        txtEmail.Text = row.Cells[0].Value.ToString();
+                        txtLoainguoidung.Text = row.Cells[1].Value.ToString();
+                        txtUsername.Text = row.Cells[2].Value.ToString();
+                        txtPassword.Text = row.Cells[3].Value.ToString();
                     }
                 }
 
@@ -309,8 +302,7 @@ namespace Nhom6_QuanLyKyTucXa
 
         public void xoatrang()
         {
-            txtTaikhoanid.Text = "";
-            txtNguoidungid.Text = "";
+            txtEmail.Text = "";
             txtLoainguoidung.Text = "";
             txtUsername.Text = "";
             txtPassword.Text = "";
@@ -321,16 +313,15 @@ namespace Nhom6_QuanLyKyTucXa
             xoatrang();
             ktThem = true;
             KhoaMo(false);
-            txtTaikhoanid.Focus();
         }
 
         private void btnSua_Click(object sender, EventArgs e)
         {
-            if (txtTaikhoanid.Text == "") return;
-            macu = txtTaikhoanid.Text;
+            if (txtEmail.Text == "") return;
+            macu = txtEmail.Text;
             ktThem = false;
             KhoaMo(false);
-            txtTaikhoanid.Focus();
+            txtEmail.Focus();
         }
 
         private void btnHuy_Click(object sender, EventArgs e)
@@ -345,16 +336,15 @@ namespace Nhom6_QuanLyKyTucXa
 
         private void btnXoa_Click(object sender, EventArgs e)
         {
-            if (txtTaikhoanid.Text == "") return;
-            DialogResult kq = MessageBox.Show("Xóa đối tượng " + txtTaikhoanid.Text + " không?", "Xóa", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (txtEmail.Text == "") return;
+            DialogResult kq = MessageBox.Show("Xóa đối tượng " + txtUsername.Text + " không?", "Xóa", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (kq == DialogResult.Yes)
             {
-                sql = "Delete from TaiKhoan where taikhoan_id = N'" + txtTaikhoanid.Text + "'";
+                sql = "Delete from TaiKhoan where WHERE email = N'" + txtEmail.Text + "'";
                 if (conn.State != ConnectionState.Open) conn.Open();
                 SqlCommand cmd = new SqlCommand(sql, conn);
                 cmd.ExecuteNonQuery();
-                txtTaikhoanid.Text = "";
-                txtNguoidungid.Text = "";
+                txtEmail.Text = "";
                 txtLoainguoidung.Text = "";
                 txtUsername.Text = "";
                 txtPassword.Text = "";
@@ -364,17 +354,11 @@ namespace Nhom6_QuanLyKyTucXa
 
         private void btnGhi_Click(object sender, EventArgs e)
         {
-            if (txtTaikhoanid.Text == "")
+            if (txtEmail.Text == "")
             {
-                MessageBox.Show("Chưa nhập id.", "Thông Báo",
+                MessageBox.Show("Chưa nhập email.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                txtTaikhoanid.Focus(); return;
-            }
-            if (txtNguoidungid.Text == "")
-            {
-                MessageBox.Show("Chưa nhập id.", "Thông Báo",
-                   MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                txtNguoidungid.Focus(); return;
+                txtEmail.Focus(); return;
             }
             if (txtLoainguoidung.Text == "")
             {
@@ -384,37 +368,40 @@ namespace Nhom6_QuanLyKyTucXa
             }
             if (txtUsername.Text == "")
             {
-                MessageBox.Show("Chưa nhập ngày sinh.", "Thông Báo",
+                MessageBox.Show("Chưa nhập tài khoản.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtUsername.Focus(); return;
             }
             if (txtPassword.Text == "")
             {
-                MessageBox.Show("Chưa nhập điểm.", "Thông Báo",
+                MessageBox.Show("Chưa nhập mật khẩu.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                 txtPassword.Focus(); return;
             }
             if (ktThem == true)
             {
-                if (ktTrungThem(txtTaikhoanid.Text) == true)
+                if (ktTrungThem(txtEmail.Text) == true)
                 {
-                    MessageBox.Show("trùng id thêm.", "thông báo", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    MessageBox.Show("trùng email.", "thông báo", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     return;
                 }
             }
             else
             {
-                if (ktTrungSua(txtTaikhoanid.Text) == true)
+                if (ktTrungSua(txtEmail.Text) == true)
                 {
-                    MessageBox.Show("trùng id sửa.", "thông báo", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                    MessageBox.Show("trùng email sửa.", "thông báo", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
                     return;
                 }
             }
 
             if (ktThem == true)
-                sql = "insert into TaiKhoan(taikhoan_id,nguoi_dung_id,loai_nguoi_dung,username,password) values(N'" + txtTaikhoanid.Text + "',N'" + txtNguoidungid.Text + "',N'" + txtLoainguoidung.Text + "',N'" + txtUsername.Text + "',N'" + txtPassword.Text + "')";
+                sql = "insert into TaiKhoan(email,loai_nguoi_dung,username,password) values(N'"  + txtEmail.Text + "',N'" + txtLoainguoidung.Text + "',N'" + txtUsername.Text + "',N'" + txtPassword.Text + "')";
             else
-                sql = "update TaiKhoan set taikhoan_id=N'" + txtTaikhoanid.Text + "' nguoi_dung_id=N'" + txtNguoidungid.Text + "', loai_nguoi_dung=N'" + txtLoainguoidung.Text + "', username=N'" + txtUsername.Text + "', password=N'" + txtPassword.Text + "' where taikhoan_id=N'" + macu + "'";
+                sql = "UPDATE TaiKhoan SET loai_nguoi_dung = N'" + txtLoainguoidung.Text +
+                  "', username = N'" + txtUsername.Text +
+                  "', password = N'" + txtPassword.Text +
+                  "' WHERE email = N'" + macu + "'";
             if (conn.State != ConnectionState.Open) conn.Open();
 
             SqlCommand cmd = new SqlCommand(sql, conn);
@@ -425,9 +412,9 @@ namespace Nhom6_QuanLyKyTucXa
         }
 
 
-        public bool ktTrungThem(string id)
+        public bool ktTrungThem(string email)
         {
-            sql = "SELECT * FROM TaiKhoan WHERE taikhoan_id=N'" + id + "'";
+            sql = "SELECT * FROM TaiKhoan WHERE email = N'" + email + "'";
             da = new SqlDataAdapter(sql, conn);
             dt = new DataTable();
             da.Fill(dt);
@@ -442,9 +429,9 @@ namespace Nhom6_QuanLyKyTucXa
 
         }
 
-        public bool ktTrungSua(string id)
+        public bool ktTrungSua(string email)
         {
-            sql = "Select * from TaiKhoan where taikhoan_id =N'" + id + "' and taikhoan_id<> N'" + macu + "'";
+            sql = "Select * from TaiKhoan where email = N'" + email + "' AND email <> N'" + macu + "'";
             da = new SqlDataAdapter(sql, conn);
             dt = new DataTable();
             da.Fill(dt);
@@ -454,6 +441,9 @@ namespace Nhom6_QuanLyKyTucXa
                 return false;
         }
 
-        
+        private void txtPassword_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }

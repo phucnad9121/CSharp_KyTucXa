@@ -37,16 +37,16 @@
             // dgvSinhVien
             // 
             this.dgvSinhVien.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvSinhVien.Location = new System.Drawing.Point(42, 152);
+            this.dgvSinhVien.Location = new System.Drawing.Point(58, 117);
             this.dgvSinhVien.Name = "dgvSinhVien";
             this.dgvSinhVien.RowHeadersWidth = 62;
             this.dgvSinhVien.RowTemplate.Height = 28;
-            this.dgvSinhVien.Size = new System.Drawing.Size(983, 359);
+            this.dgvSinhVien.Size = new System.Drawing.Size(748, 287);
             this.dgvSinhVien.TabIndex = 0;
             // 
             // btnLoaddata
             // 
-            this.btnLoaddata.Location = new System.Drawing.Point(272, 82);
+            this.btnLoaddata.Location = new System.Drawing.Point(191, 44);
             this.btnLoaddata.Name = "btnLoaddata";
             this.btnLoaddata.Size = new System.Drawing.Size(187, 52);
             this.btnLoaddata.TabIndex = 1;
@@ -56,7 +56,7 @@
             // 
             // btnAdd
             // 
-            this.btnAdd.Location = new System.Drawing.Point(613, 82);
+            this.btnAdd.Location = new System.Drawing.Point(503, 44);
             this.btnAdd.Name = "btnAdd";
             this.btnAdd.Size = new System.Drawing.Size(192, 52);
             this.btnAdd.TabIndex = 2;
@@ -68,13 +68,14 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1067, 562);
+            this.ClientSize = new System.Drawing.Size(864, 442);
             this.Controls.Add(this.btnAdd);
             this.Controls.Add(this.btnLoaddata);
             this.Controls.Add(this.dgvSinhVien);
             this.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.Name = "ConfirmSV";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "ConfirmSV";
             ((System.ComponentModel.ISupportInitialize)(this.dgvSinhVien)).EndInit();
             this.ResumeLayout(false);

@@ -63,9 +63,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _462570851_610330244839257_5941149156611273099_n {
+        internal static System.Drawing.Bitmap meme {
             get {
-                object obj = ResourceManager.GetObject("462570851_610330244839257_5941149156611273099_n", resourceCulture);
+                object obj = ResourceManager.GetObject("meme", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -73,9 +73,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _519d96cf_e21c_48cd_ac12_3200f4a48728 {
+        internal static System.Drawing.Bitmap pexels_george_pak_7969098 {
             get {
-                object obj = ResourceManager.GetObject("519d96cf-e21c-48cd-ac12-3200f4a48728", resourceCulture);
+                object obj = ResourceManager.GetObject("pexels-george-pak-7969098", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -83,9 +83,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _59cb95be_da7e_435a_b773_4914c6f73eef {
+        internal static System.Drawing.Bitmap Screenshot_2024_12_24_210601 {
             get {
-                object obj = ResourceManager.GetObject("59cb95be-da7e-435a-b773-4914c6f73eef", resourceCulture);
+                object obj = ResourceManager.GetObject("Screenshot 2024-12-24 210601", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -93,9 +93,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Screenshot_2024_10_19_151708 {
+        internal static System.Drawing.Bitmap sign_in {
             get {
-                object obj = ResourceManager.GetObject("Screenshot 2024-10-19 151708", resourceCulture);
+                object obj = ResourceManager.GetObject("sign-in", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -103,9 +103,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Screenshot_2024_12_28_154548 {
+        internal static System.Drawing.Bitmap SoDoPhong {
             get {
-                object obj = ResourceManager.GetObject("Screenshot 2024-12-28 154548", resourceCulture);
+                object obj = ResourceManager.GetObject("SoDoPhong", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -113,9 +113,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap tải_xuống {
+        internal static System.Drawing.Bitmap tichV {
             get {
-                object obj = ResourceManager.GetObject("tải xuống", resourceCulture);
+                object obj = ResourceManager.GetObject("tichV", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -123,19 +123,9 @@ namespace Nhom6_QuanLyKyTucXa.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap utt {
+        internal static System.Drawing.Bitmap z6211343117589_b60182ed722aee641c1615cdf21aaea3 {
             get {
-                object obj = ResourceManager.GetObject("utt", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap z6177517506973_b4d78d89ee1f264a20671650b921789e {
-            get {
-                object obj = ResourceManager.GetObject("z6177517506973_b4d78d89ee1f264a20671650b921789e", resourceCulture);
+                object obj = ResourceManager.GetObject("z6211343117589_b60182ed722aee641c1615cdf21aaea3", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

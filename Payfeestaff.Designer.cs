@@ -40,20 +40,22 @@
             this.lblCmnd = new System.Windows.Forms.Label();
             this.lblHoten = new System.Windows.Forms.Label();
             this.btnSearch = new System.Windows.Forms.Button();
-            this.btnTraluong = new System.Windows.Forms.Button();
+            this.btnThanhToan = new System.Windows.Forms.Button();
             this.dgvPayfeestaff = new System.Windows.Forms.DataGridView();
             this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.Column9 = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.dtpNgaythang = new System.Windows.Forms.DateTimePicker();
             this.label1 = new System.Windows.Forms.Label();
             this.txtTraLuong = new System.Windows.Forms.TextBox();
             this.lblTraluong = new System.Windows.Forms.Label();
-            this.txtTrangthai = new System.Windows.Forms.TextBox();
             this.lblTrangthai = new System.Windows.Forms.Label();
             this.btnClear = new System.Windows.Forms.Button();
+            this.cboTrangThai = new System.Windows.Forms.ComboBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPayfeestaff)).BeginInit();
             this.SuspendLayout();
             // 
@@ -65,6 +67,7 @@
             this.btnThongKe.TabIndex = 90;
             this.btnThongKe.Text = "Thống kê";
             this.btnThongKe.UseVisualStyleBackColor = true;
+            this.btnThongKe.Click += new System.EventHandler(this.btnThongKe_Click);
             // 
             // txtSDT
             // 
@@ -158,15 +161,15 @@
             this.btnSearch.UseVisualStyleBackColor = true;
             this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
-            // btnTraluong
+            // btnThanhToan
             // 
-            this.btnTraluong.Location = new System.Drawing.Point(910, 208);
-            this.btnTraluong.Name = "btnTraluong";
-            this.btnTraluong.Size = new System.Drawing.Size(176, 43);
-            this.btnTraluong.TabIndex = 69;
-            this.btnTraluong.Text = "Trả lương";
-            this.btnTraluong.UseVisualStyleBackColor = true;
-            this.btnTraluong.Click += new System.EventHandler(this.btnTraluong_Click);
+            this.btnThanhToan.Location = new System.Drawing.Point(910, 208);
+            this.btnThanhToan.Name = "btnThanhToan";
+            this.btnThanhToan.Size = new System.Drawing.Size(176, 43);
+            this.btnThanhToan.TabIndex = 69;
+            this.btnThanhToan.Text = "Thanh Toán";
+            this.btnThanhToan.UseVisualStyleBackColor = true;
+            this.btnThanhToan.Click += new System.EventHandler(this.btnTraluong_Click);
             // 
             // dgvPayfeestaff
             // 
@@ -177,14 +180,16 @@
             this.Column1,
             this.Column2,
             this.Column5,
+            this.Column3,
             this.Column6,
+            this.Column4,
             this.Column9});
-            this.dgvPayfeestaff.Location = new System.Drawing.Point(69, 348);
+            this.dgvPayfeestaff.Location = new System.Drawing.Point(147, 348);
             this.dgvPayfeestaff.Name = "dgvPayfeestaff";
             this.dgvPayfeestaff.ReadOnly = true;
             this.dgvPayfeestaff.RowHeadersWidth = 62;
             this.dgvPayfeestaff.RowTemplate.Height = 28;
-            this.dgvPayfeestaff.Size = new System.Drawing.Size(1339, 350);
+            this.dgvPayfeestaff.Size = new System.Drawing.Size(1198, 350);
             this.dgvPayfeestaff.TabIndex = 68;
             // 
             // Column1
@@ -214,6 +219,15 @@
             this.Column5.ReadOnly = true;
             this.Column5.Width = 150;
             // 
+            // Column3
+            // 
+            this.Column3.DataPropertyName = "thang";
+            this.Column3.HeaderText = "Tháng";
+            this.Column3.MinimumWidth = 8;
+            this.Column3.Name = "Column3";
+            this.Column3.ReadOnly = true;
+            this.Column3.Width = 150;
+            // 
             // Column6
             // 
             this.Column6.DataPropertyName = "so_dien_thoai";
@@ -223,10 +237,19 @@
             this.Column6.ReadOnly = true;
             this.Column6.Width = 170;
             // 
+            // Column4
+            // 
+            this.Column4.DataPropertyName = "trang_thai";
+            this.Column4.HeaderText = "Trạng Thái";
+            this.Column4.MinimumWidth = 8;
+            this.Column4.Name = "Column4";
+            this.Column4.ReadOnly = true;
+            this.Column4.Width = 150;
+            // 
             // Column9
             // 
-            this.Column9.DataPropertyName = "luong_co_ban";
-            this.Column9.HeaderText = "lương cb";
+            this.Column9.DataPropertyName = "so_tien";
+            this.Column9.HeaderText = "Số tiền";
             this.Column9.MinimumWidth = 8;
             this.Column9.Name = "Column9";
             this.Column9.ReadOnly = true;
@@ -264,13 +287,6 @@
             this.lblTraluong.TabIndex = 93;
             this.lblTraluong.Text = "Trả Lương :";
             // 
-            // txtTrangthai
-            // 
-            this.txtTrangthai.Location = new System.Drawing.Point(652, 147);
-            this.txtTrangthai.Name = "txtTrangthai";
-            this.txtTrangthai.Size = new System.Drawing.Size(232, 33);
-            this.txtTrangthai.TabIndex = 96;
-            // 
             // lblTrangthai
             // 
             this.lblTrangthai.AutoSize = true;
@@ -288,14 +304,26 @@
             this.btnClear.TabIndex = 97;
             this.btnClear.Text = "Clear";
             this.btnClear.UseVisualStyleBackColor = true;
+            this.btnClear.Click += new System.EventHandler(this.btnClear_Click);
+            // 
+            // cboTrangThai
+            // 
+            this.cboTrangThai.FormattingEnabled = true;
+            this.cboTrangThai.Items.AddRange(new object[] {
+            "DangLam",
+            "DaNghi"});
+            this.cboTrangThai.Location = new System.Drawing.Point(652, 147);
+            this.cboTrangThai.Name = "cboTrangThai";
+            this.cboTrangThai.Size = new System.Drawing.Size(232, 33);
+            this.cboTrangThai.TabIndex = 98;
             // 
             // Payfeestaff
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1495, 710);
+            this.Controls.Add(this.cboTrangThai);
             this.Controls.Add(this.btnClear);
-            this.Controls.Add(this.txtTrangthai);
             this.Controls.Add(this.lblTrangthai);
             this.Controls.Add(this.txtTraLuong);
             this.Controls.Add(this.lblTraluong);
@@ -313,7 +341,7 @@
             this.Controls.Add(this.lblCmnd);
             this.Controls.Add(this.lblHoten);
             this.Controls.Add(this.btnSearch);
-            this.Controls.Add(this.btnTraluong);
+            this.Controls.Add(this.btnThanhToan);
             this.Controls.Add(this.dgvPayfeestaff);
             this.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4);
@@ -339,19 +367,21 @@
         private System.Windows.Forms.Label lblCmnd;
         private System.Windows.Forms.Label lblHoten;
         private System.Windows.Forms.Button btnSearch;
-        private System.Windows.Forms.Button btnTraluong;
+        private System.Windows.Forms.Button btnThanhToan;
         private System.Windows.Forms.DataGridView dgvPayfeestaff;
         private System.Windows.Forms.DateTimePicker dtpNgaythang;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.TextBox txtTraLuong;
         private System.Windows.Forms.Label lblTraluong;
-        private System.Windows.Forms.TextBox txtTrangthai;
         private System.Windows.Forms.Label lblTrangthai;
         private System.Windows.Forms.Button btnClear;
+        private System.Windows.Forms.ComboBox cboTrangThai;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column1;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column5;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column6;
+        private System.Windows.Forms.DataGridViewTextBoxColumn Column4;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column9;
     }
 }

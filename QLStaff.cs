@@ -44,44 +44,44 @@ namespace Nhom6_QuanLyKyTucXa
 
             //Tạo mới một Excel WorkBook 
 
-            oExcel.Visible = true;
+            oExcel.Visible = true; // Mở Excel và hiển thị nó cho người dùng.
 
-            oExcel.DisplayAlerts = false;
+            oExcel.DisplayAlerts = false; // Tắt các thông báo của Excel 
 
-            oExcel.Application.SheetsInNewWorkbook = 1;
+            oExcel.Application.SheetsInNewWorkbook = 1; //  Chỉ tạo một sheet trong workbook mới.
 
-            oBooks = oExcel.Workbooks;
+            oBooks = oExcel.Workbooks; 
 
-            oBook = (Microsoft.Office.Interop.Excel.Workbook)(oExcel.Workbooks.Add(Type.Missing));
+            oBook = (Microsoft.Office.Interop.Excel.Workbook)(oExcel.Workbooks.Add(Type.Missing)); // Tạo một workbook mới.
 
             oSheets = oBook.Worksheets;
 
-            oSheet = (Microsoft.Office.Interop.Excel.Worksheet)oSheets.get_Item(1);
+            oSheet = (Microsoft.Office.Interop.Excel.Worksheet)oSheets.get_Item(1); // Lấy sheet đầu tiên trong workbook.
 
-            oSheet.Name = sheetName;
+            oSheet.Name = sheetName; // Đặt tên cho sheet là giá trị từ tham số sheetName.
 
-            // Tạo phần Tiêu đề
+            // Tạo phần Tiêu đề từ A1 - I1
             Microsoft.Office.Interop.Excel.Range head = oSheet.get_Range("A1", "I1");
 
-            head.MergeCells = true;
+            head.MergeCells = true; // hợp nhất các ô từ a1 đến i1
 
-            head.Value2 = title;
+            head.Value2 = title; // Gán tiêu đề cho vùng ô từ A1 đến I1.
 
-            head.Font.Bold = true;
+            head.Font.Bold = true; // đặt chữ in đậm
 
-            head.Font.Name = "Times New Roman";
+            head.Font.Name = "Times New Roman"; // font chữ
 
-            head.Font.Size = "20";
+            head.Font.Size = "20"; // kích thước chữ
 
-            head.HorizontalAlignment = Microsoft.Office.Interop.Excel.XlHAlign.xlHAlignCenter;
+            head.HorizontalAlignment = Microsoft.Office.Interop.Excel.XlHAlign.xlHAlignCenter; // Căn giữa 2 tiêu đề
 
             // Tạo tiêu đề cột 
 
             Microsoft.Office.Interop.Excel.Range cl1 = oSheet.get_Range("A3", "A3");
 
-            cl1.Value2 = "ID";
+            cl1.Value2 = "ID"; // gán tên cột
 
-            cl1.ColumnWidth = 12;
+            cl1.ColumnWidth = 12; // độ rộng của cột
 
             Microsoft.Office.Interop.Excel.Range cl2 = oSheet.get_Range("B3", "B3");
 
@@ -147,7 +147,7 @@ namespace Nhom6_QuanLyKyTucXa
 
             object[,] arr = new object[dataTable.Rows.Count, dataTable.Columns.Count];
 
-            //Chuyển dữ liệu từ DataTable vào mảng đối tượng
+            //Chuyển dữ liệu từ DataTable sang mảng đối tượng( Chuyển dl datatable sang thành 1 mảng 2 chiều rồi gán dữ liệu vào vùng Exel  
 
             for (int row = 0; row < dataTable.Rows.Count; row++)
             {
@@ -159,9 +159,9 @@ namespace Nhom6_QuanLyKyTucXa
                 }
             }
 
-            //Thiết lập vùng điền dữ liệu
+            //Thiết lập vùng điền dữ liệu vào exel
 
-            int rowStart = 4;
+            int rowStart = 4; // dữ liệu hiển thị từ dòng thứ 4
 
             int columnStart = 1;
 
@@ -189,13 +189,9 @@ namespace Nhom6_QuanLyKyTucXa
 
             range.Borders.LineStyle = Microsoft.Office.Interop.Excel.Constants.xlSolid;
 
-            // Căn giữa cột mã nhân viên
+ 
 
-            //Microsoft.Office.Interop.Excel.Range c3 = (Microsoft.Office.Interop.Excel.Range)oSheet.Cells[rowEnd, columnStart];
-
-            //Microsoft.Office.Interop.Excel.Range c4 = oSheet.get_Range(c1, c3);
-
-            //Căn giữa cả bảng 
+            //Căn giữa toàn bộ các bảng dữ liệu 
             oSheet.get_Range(c1, c2).HorizontalAlignment = Microsoft.Office.Interop.Excel.XlHAlign.xlHAlignCenter;
         }
 
@@ -446,7 +442,7 @@ namespace Nhom6_QuanLyKyTucXa
             {
                 MessageBox.Show("Chưa nhập điểm.", "Thông Báo",
                    MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
-                txtNgaybd.Focus(); return;
+                txtLuongcb.Focus(); return;
             }
             if (ktThem == true)
             {
@@ -468,7 +464,7 @@ namespace Nhom6_QuanLyKyTucXa
             if (ktThem == true)
                 sql = "insert into NhanVien(nv_id,ho_ten,ngay_sinh,gioi_tinh,cmnd,so_dien_thoai,dia_chi,ngay_bat_dau,luong_co_ban) values(N'" + txtidnv.Text + "',N'" + txtHoten.Text + "',N'" + txtNgaysinh.Text + "',N'" + txtGioitinh.Text + "',N'" + txtCmnd.Text + "',N'" + txtSDT.Text + "',N'" + txtDiachi.Text + "',N'" + txtNgaybd.Text + "',N'" + txtLuongcb.Text + "')";
             else
-                sql = "update NhanVien set nv_id=N'" + txtidnv.Text + "' ho_ten=N'" + txtHoten.Text + "' ngay_sinh=N'" + txtNgaysinh.Text + "' gioi_tinh=N'" + txtGioitinh.Text + "', cmnd=N'" + txtCmnd.Text + "', so_dien_thoai=N'" + txtSDT.Text + "', dia_chi=N'" + txtDiachi.Text + "', ngay_bat_dau=N'" + txtNgaybd.Text + "', luong_co_ban=N'" + txtLuongcb.Text + "' where nv_id=N'" + macu + "'";
+                sql = "update NhanVien set nv_id=N'" + txtidnv.Text + "', ho_ten=N'" + txtHoten.Text + "', ngay_sinh=N'" + txtNgaysinh.Text + "', gioi_tinh=N'" + txtGioitinh.Text + "', cmnd=N'" + txtCmnd.Text + "', so_dien_thoai=N'" + txtSDT.Text + "', dia_chi=N'" + txtDiachi.Text + "', ngay_bat_dau=N'" + txtNgaybd.Text + "', luong_co_ban=N'" + txtLuongcb.Text + "' where nv_id=N'" + macu + "'";
             if (conn.State != ConnectionState.Open) conn.Open();
 
             SqlCommand cmd = new SqlCommand(sql, conn);
@@ -547,13 +543,5 @@ namespace Nhom6_QuanLyKyTucXa
             }
             TimKiem(keyword);
         }
-
-
-
-        //private void btnClose_Click(object sender, EventArgs e)
-        //{
-        //    // Đóng form hiện tại
-        //    this.Close();
-        //}
     }
 }

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using QuanLyYKienSinhVien;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,11 +13,53 @@ namespace Nhom6_QuanLyKyTucXa
 {
     public partial class Form2 : Form
     {
-        public Form2()
+
+        private string currentUser;
+        private string userType;
+        public Form2(string _usertype,string username)
         {
             InitializeComponent();
             this.IsMdiContainer = true;
+            //MessageBox.Show($"UserType: {_usertype}");
+            userType = _usertype;
+            //this.userType = userType;
+
+            this.currentUser = username;
+            PhanQuyenNguoiDung();
         }
+
+        private void PhanQuyenNguoiDung()
+        {
+            // Phân quyền cho Admin, Nhân viên, Sinh viên
+            if (userType == "Admin")
+            {
+                // Admin có thể sử dụng tất cả các chức năng
+                QuyenAdmin();
+            }
+            else if (userType == "NhanVien")
+            {
+                // Nhân viên không thể truy cập Danh mục Quản lý và Sinh viên
+                QuyenNhanVien();
+            }
+            
+        }
+
+        private void QuyenAdmin()
+        {
+            // Mở tất cả các menu
+            mnuManage.Visible = true;
+            mnuStaff.Visible = true;
+           
+        }
+
+        private void QuyenNhanVien()
+        {
+            // Disable Danh mục Quản lý và Sinh viên
+            mnuManage.Visible = false;
+            
+        }
+
+        
 
         private void quảnLýPhòngToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -28,18 +71,18 @@ namespace Nhom6_QuanLyKyTucXa
 
         }
 
-        private void báoCáoTìnhTrạngPhòngToolStripMenuItem_Click(object sender, EventArgs e)
+        private void mnuStatisticFeeRoom_Click(object sender, EventArgs e)
         {
-
+            StatisticFeeRoom statisticFeeRoom = new StatisticFeeRoom();
+            statisticFeeRoom.Show();
         }
 
 
 
-        private void mnuComment_Click(object sender, EventArgs e)
+        private void mnuNews_Click(object sender, EventArgs e)
         {
-            Form1 fn = new Form1();
-            fn.Show();
-            this.Close();
+            News news = new News();
+            news.Show();
         }
 
         private void menuStrip1_ItemClicked(object sender, ToolStripItemClickedEventArgs e)
@@ -59,9 +102,10 @@ namespace Nhom6_QuanLyKyTucXa
 
         private void mnuLogout_Click(object sender, EventArgs e)
         {
+            this.Close(); 
             Form1 fn = new Form1();
             fn.Show();
-            this.Close();
+            
         }
 
         private void mnuQLAccount_Click(object sender, EventArgs e)
@@ -97,16 +141,85 @@ namespace Nhom6_QuanLyKyTucXa
             payfeestaff.Show();
         }
 
-        private void mnuSignup_Click(object sender, EventArgs e)
-        {
-            ĐkyPhong signp = new ĐkyPhong();
-            signp.Show();
-        }
+        
 
         private void mnuConfirm_Click(object sender, EventArgs e)
         {
             ConfirmSV confirmSV = new ConfirmSV();
             confirmSV.Show();
+        }
+
+        private void mnuQLRoom_Click_1(object sender, EventArgs e)
+        {
+            QLRoom qlroom = new QLRoom();   
+            qlroom.Show();
+        }
+
+        private void mnuPhanPhong_Click(object sender, EventArgs e)
+        {
+            PhanPhong phanPhong = new PhanPhong();
+            phanPhong.Show();
+        }
+
+        private void mnuNotification_Click(object sender, EventArgs e)
+        {
+            ThongBao thongBao = new ThongBao();
+            thongBao.Show();
+        }
+
+        private void toolStripContainer5_ContentPanel_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void mnuSignuproom_Click(object sender, EventArgs e)
+        {
+            ĐkyPhong signp = new ĐkyPhong();
+            signp.Show();
+        }
+
+        private void mnuManage_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void mnuChangepass_Click(object sender, EventArgs e)
+        {
+            Change_Password changePassword = new Change_Password(currentUser);
+            changePassword.ShowDialog();
+            
+        }
+
+        private void mnuOpinion_Click(object sender, EventArgs e)
+        {
+            YKien YK = new YKien();
+            YK.Show();
+
+        }
+
+        private void mnuDiagram_Click(object sender, EventArgs e)
+        {
+            SoDoPhong phong = new SoDoPhong();
+            phong.Show();
+        }
+
+        private void mnuSupport_Click(object sender, EventArgs e)
+        {
+            //Support_Student ss = new Support_Student();
+            //ss.Show();
+        }
+
+        private void mnuStatusroom_Click(object sender, EventArgs e)
+        {
+            TinhTrangPhong tinhTrangPhong = new TinhTrangPhong();
+            tinhTrangPhong.Show();
+        }
+
+        private void mnuSupportStudent_Click_1(object sender, EventArgs e)
+        {
+
+            Support_Student ss = new Support_Student();
+            ss.Show();
         }
     }
 }

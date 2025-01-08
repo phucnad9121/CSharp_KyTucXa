@@ -97,7 +97,7 @@
             // lblSDT
             // 
             this.lblSDT.AutoSize = true;
-            this.lblSDT.Location = new System.Drawing.Point(530, 22);
+            this.lblSDT.Location = new System.Drawing.Point(531, 27);
             this.lblSDT.Name = "lblSDT";
             this.lblSDT.Size = new System.Drawing.Size(66, 25);
             this.lblSDT.TabIndex = 60;
@@ -106,7 +106,7 @@
             // lblDiachi
             // 
             this.lblDiachi.AutoSize = true;
-            this.lblDiachi.Location = new System.Drawing.Point(530, 86);
+            this.lblDiachi.Location = new System.Drawing.Point(522, 92);
             this.lblDiachi.Name = "lblDiachi";
             this.lblDiachi.Size = new System.Drawing.Size(88, 25);
             this.lblDiachi.TabIndex = 59;
@@ -131,7 +131,7 @@
             // lblThongBao
             // 
             this.lblThongBao.AutoSize = true;
-            this.lblThongBao.Location = new System.Drawing.Point(648, 310);
+            this.lblThongBao.Location = new System.Drawing.Point(56, 320);
             this.lblThongBao.Name = "lblThongBao";
             this.lblThongBao.Size = new System.Drawing.Size(110, 25);
             this.lblThongBao.TabIndex = 56;
@@ -140,7 +140,7 @@
             // lblError
             // 
             this.lblError.AutoSize = true;
-            this.lblError.Location = new System.Drawing.Point(648, 271);
+            this.lblError.Location = new System.Drawing.Point(1302, 320);
             this.lblError.Name = "lblError";
             this.lblError.Size = new System.Drawing.Size(134, 25);
             this.lblError.TabIndex = 55;
@@ -180,31 +180,32 @@
             // 
             // btnSua
             // 
-            this.btnSua.Location = new System.Drawing.Point(1003, 70);
+            this.btnSua.Location = new System.Drawing.Point(1003, 74);
             this.btnSua.Name = "btnSua";
             this.btnSua.Size = new System.Drawing.Size(176, 43);
             this.btnSua.TabIndex = 46;
-            this.btnSua.Text = "Sửa sinh viên";
+            this.btnSua.Text = "Sửa Nhân Viên";
             this.btnSua.UseVisualStyleBackColor = true;
             this.btnSua.Click += new System.EventHandler(this.btnSua_Click);
             // 
             // btnXoa
             // 
+            this.btnXoa.AutoSize = true;
             this.btnXoa.Location = new System.Drawing.Point(1003, 129);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(176, 43);
             this.btnXoa.TabIndex = 45;
-            this.btnXoa.Text = "Xóa sinh viên";
+            this.btnXoa.Text = "Xóa Nhân Viên";
             this.btnXoa.UseVisualStyleBackColor = true;
             this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
             // 
             // btnGhi
             // 
-            this.btnGhi.Location = new System.Drawing.Point(1206, 13);
+            this.btnGhi.Location = new System.Drawing.Point(1260, 13);
             this.btnGhi.Name = "btnGhi";
-            this.btnGhi.Size = new System.Drawing.Size(230, 43);
+            this.btnGhi.Size = new System.Drawing.Size(176, 43);
             this.btnGhi.TabIndex = 44;
-            this.btnGhi.Text = "Ghi tông tin sinh viên";
+            this.btnGhi.Text = "Ghi Thông Tin";
             this.btnGhi.UseVisualStyleBackColor = true;
             this.btnGhi.Click += new System.EventHandler(this.btnGhi_Click);
             // 
@@ -220,11 +221,14 @@
             // 
             // btnThem
             // 
-            this.btnThem.Location = new System.Drawing.Point(1003, 13);
+            this.btnThem.AutoSize = true;
+            this.btnThem.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.btnThem.Location = new System.Drawing.Point(1003, 20);
             this.btnThem.Name = "btnThem";
-            this.btnThem.Size = new System.Drawing.Size(176, 43);
+            this.btnThem.Size = new System.Drawing.Size(202, 43);
             this.btnThem.TabIndex = 42;
-            this.btnThem.Text = "Thêm sinh viên";
+            this.btnThem.Text = "Thêm Nhân Viên";
+            this.btnThem.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.btnThem.UseVisualStyleBackColor = true;
             this.btnThem.Click += new System.EventHandler(this.btnThem_Click);
             // 
@@ -232,6 +236,7 @@
             // 
             this.dgvStaff.AllowUserToAddRows = false;
             this.dgvStaff.AllowUserToDeleteRows = false;
+            this.dgvStaff.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvStaff.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvStaff.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
             this.Column1,
@@ -243,12 +248,12 @@
             this.Column7,
             this.Column8,
             this.Column9});
-            this.dgvStaff.Location = new System.Drawing.Point(79, 348);
+            this.dgvStaff.Location = new System.Drawing.Point(61, 348);
             this.dgvStaff.Name = "dgvStaff";
             this.dgvStaff.ReadOnly = true;
             this.dgvStaff.RowHeadersWidth = 62;
             this.dgvStaff.RowTemplate.Height = 28;
-            this.dgvStaff.Size = new System.Drawing.Size(1339, 350);
+            this.dgvStaff.Size = new System.Drawing.Size(1375, 350);
             this.dgvStaff.TabIndex = 41;
             this.dgvStaff.CellMouseClick += new System.Windows.Forms.DataGridViewCellMouseEventHandler(this.dgvStaff_CellMouseClick);
             // 
@@ -259,7 +264,6 @@
             this.Column1.MinimumWidth = 8;
             this.Column1.Name = "Column1";
             this.Column1.ReadOnly = true;
-            this.Column1.Width = 110;
             // 
             // Column2
             // 
@@ -268,7 +272,6 @@
             this.Column2.MinimumWidth = 8;
             this.Column2.Name = "Column2";
             this.Column2.ReadOnly = true;
-            this.Column2.Width = 150;
             // 
             // Column3
             // 
@@ -277,7 +280,6 @@
             this.Column3.MinimumWidth = 8;
             this.Column3.Name = "Column3";
             this.Column3.ReadOnly = true;
-            this.Column3.Width = 140;
             // 
             // Column4
             // 
@@ -286,7 +288,6 @@
             this.Column4.MinimumWidth = 8;
             this.Column4.Name = "Column4";
             this.Column4.ReadOnly = true;
-            this.Column4.Width = 130;
             // 
             // Column5
             // 
@@ -295,7 +296,6 @@
             this.Column5.MinimumWidth = 8;
             this.Column5.Name = "Column5";
             this.Column5.ReadOnly = true;
-            this.Column5.Width = 150;
             // 
             // Column6
             // 
@@ -304,7 +304,6 @@
             this.Column6.MinimumWidth = 8;
             this.Column6.Name = "Column6";
             this.Column6.ReadOnly = true;
-            this.Column6.Width = 170;
             // 
             // Column7
             // 
@@ -313,7 +312,6 @@
             this.Column7.MinimumWidth = 8;
             this.Column7.Name = "Column7";
             this.Column7.ReadOnly = true;
-            this.Column7.Width = 120;
             // 
             // Column8
             // 
@@ -322,7 +320,6 @@
             this.Column8.MinimumWidth = 8;
             this.Column8.Name = "Column8";
             this.Column8.ReadOnly = true;
-            this.Column8.Width = 150;
             // 
             // Column9
             // 
@@ -331,7 +328,6 @@
             this.Column9.MinimumWidth = 8;
             this.Column9.Name = "Column9";
             this.Column9.ReadOnly = true;
-            this.Column9.Width = 130;
             // 
             // txtNgaybd
             // 
@@ -342,7 +338,7 @@
             // 
             // txtLuongcb
             // 
-            this.txtLuongcb.Location = new System.Drawing.Point(653, 210);
+            this.txtLuongcb.Location = new System.Drawing.Point(653, 207);
             this.txtLuongcb.Name = "txtLuongcb";
             this.txtLuongcb.Size = new System.Drawing.Size(232, 33);
             this.txtLuongcb.TabIndex = 66;
@@ -350,7 +346,7 @@
             // lblNgaybd
             // 
             this.lblNgaybd.AutoSize = true;
-            this.lblNgaybd.Location = new System.Drawing.Point(530, 150);
+            this.lblNgaybd.Location = new System.Drawing.Point(519, 154);
             this.lblNgaybd.Name = "lblNgaybd";
             this.lblNgaybd.Size = new System.Drawing.Size(99, 25);
             this.lblNgaybd.TabIndex = 65;
@@ -359,7 +355,7 @@
             // lblLuongcb
             // 
             this.lblLuongcb.AutoSize = true;
-            this.lblLuongcb.Location = new System.Drawing.Point(530, 215);
+            this.lblLuongcb.Location = new System.Drawing.Point(522, 218);
             this.lblLuongcb.Name = "lblLuongcb";
             this.lblLuongcb.Size = new System.Drawing.Size(107, 25);
             this.lblLuongcb.TabIndex = 64;
@@ -406,7 +402,7 @@
             // 
             // btnSearch
             // 
-            this.btnSearch.Location = new System.Drawing.Point(1291, 211);
+            this.btnSearch.Location = new System.Drawing.Point(1282, 210);
             this.btnSearch.Name = "btnSearch";
             this.btnSearch.Size = new System.Drawing.Size(154, 38);
             this.btnSearch.TabIndex = 70;

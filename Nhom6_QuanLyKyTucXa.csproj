@@ -49,11 +49,23 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Change_Password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Change_Password.Designer.cs">
+      <DependentUpon>Change_Password.cs</DependentUpon>
+    </Compile>
     <Compile Include="ConfirmSV.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="ConfirmSV.Designer.cs">
       <DependentUpon>ConfirmSV.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forget_Password.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forget_Password.Designer.cs">
+      <DependentUpon>Forget_Password.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -68,19 +80,42 @@
       <DependentUpon>Form2.cs</DependentUpon>
     </Compile>
     <Compile Include="function.cs" />
+    <Compile Include="News.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="News.Designer.cs">
+      <DependentUpon>News.cs</DependentUpon>
+    </Compile>
     <Compile Include="Payfeestaff.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Payfeestaff.Designer.cs">
       <DependentUpon>Payfeestaff.cs</DependentUpon>
     </Compile>
+    <Compile Include="PhanPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhanPhong.Designer.cs">
+      <DependentUpon>PhanPhong.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
     <Compile Include="QLAccount.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="QLAccount.Designer.cs">
       <DependentUpon>QLAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLRoom.Designer.cs">
+      <DependentUpon>QLRoom.cs</DependentUpon>
     </Compile>
     <Compile Include="QLStaff.cs">
       <SubType>Form</SubType>
@@ -94,14 +129,62 @@
     <Compile Include="QLStudent.Designer.cs">
       <DependentUpon>QLStudent.cs</DependentUpon>
     </Compile>
+    <Compile Include="Register.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Register.Designer.cs">
+      <DependentUpon>Register.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SoDoPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SoDoPhong.Designer.cs">
+      <DependentUpon>SoDoPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StatisticFeeRoom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StatisticFeeRoom.Designer.cs">
+      <DependentUpon>StatisticFeeRoom.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Support_Student.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Support_Student.Designer.cs">
+      <DependentUpon>Support_Student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongBao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongBao.Designer.cs">
+      <DependentUpon>ThongBao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TinhTrangPhong.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TinhTrangPhong.Designer.cs">
+      <DependentUpon>TinhTrangPhong.cs</DependentUpon>
+    </Compile>
+    <Compile Include="YKien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="YKien.Designer.cs">
+      <DependentUpon>YKien.cs</DependentUpon>
+    </Compile>
     <Compile Include="ĐkyPhong.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="ĐkyPhong.Designer.cs">
       <DependentUpon>ĐkyPhong.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Change_Password.resx">
+      <DependentUpon>Change_Password.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="ConfirmSV.resx">
       <DependentUpon>ConfirmSV.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forget_Password.resx">
+      <DependentUpon>Forget_Password.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
@@ -109,27 +192,52 @@
     <EmbeddedResource Include="Form2.resx">
       <DependentUpon>Form2.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="News.resx">
+      <DependentUpon>News.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Payfeestaff.resx">
       <DependentUpon>Payfeestaff.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="PhanPhong.resx">
+      <DependentUpon>PhanPhong.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
-      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DependentUpon>Resources.resx</DependentUpon>
-      <DesignTime>True</DesignTime>
-    </Compile>
     <EmbeddedResource Include="QLAccount.resx">
       <DependentUpon>QLAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLRoom.resx">
+      <DependentUpon>QLRoom.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="QLStaff.resx">
       <DependentUpon>QLStaff.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="QLStudent.resx">
       <DependentUpon>QLStudent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Register.resx">
+      <DependentUpon>Register.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SoDoPhong.resx">
+      <DependentUpon>SoDoPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StatisticFeeRoom.resx">
+      <DependentUpon>StatisticFeeRoom.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Support_Student.resx">
+      <DependentUpon>Support_Student.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongBao.resx">
+      <DependentUpon>ThongBao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TinhTrangPhong.resx">
+      <DependentUpon>TinhTrangPhong.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="YKien.resx">
+      <DependentUpon>YKien.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="ĐkyPhong.resx">
       <DependentUpon>ĐkyPhong.cs</DependentUpon>
@@ -148,28 +256,25 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\462570851_610330244839257_5941149156611273099_n.jpg" />
+    <None Include="Resources\pexels-george-pak-7969098.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\utt.jpg" />
+    <None Include="Resources\Screenshot 2024-12-24 210601.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Screenshot 2024-10-19 151708.png" />
+    <None Include="Resources\meme.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\tải xuống.jpg" />
+    <None Include="Resources\SoDoPhong.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\Screenshot 2024-12-28 154548.png" />
+    <None Include="Resources\z6211343117589_b60182ed722aee641c1615cdf21aaea3.jpg" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\59cb95be-da7e-435a-b773-4914c6f73eef.jpg" />
+    <None Include="Resources\sign-in.png" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\519d96cf-e21c-48cd-ac12-3200f4a48728.jpg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\z6177517506973_b4d78d89ee1f264a20671650b921789e.jpg" />
+    <None Include="Resources\tichV.jpg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

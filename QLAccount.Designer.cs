@@ -48,7 +48,9 @@
             this.txtLoainguoidung = new System.Windows.Forms.TextBox();
             this.lblError = new System.Windows.Forms.Label();
             this.lblThongBao = new System.Windows.Forms.Label();
-            this.btnThongKe = new System.Windows.Forms.Button();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txtKeyword = new System.Windows.Forms.TextBox();
+            this.btnSearch = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dgvAccount)).BeginInit();
             this.SuspendLayout();
             // 
@@ -63,7 +65,7 @@
             this.Column3,
             this.Column4,
             this.Column5});
-            this.dgvAccount.Location = new System.Drawing.Point(82, 348);
+            this.dgvAccount.Location = new System.Drawing.Point(41, 404);
             this.dgvAccount.Name = "dgvAccount";
             this.dgvAccount.ReadOnly = true;
             this.dgvAccount.RowHeadersWidth = 62;
@@ -117,7 +119,7 @@
             // 
             // btnHuy
             // 
-            this.btnHuy.Location = new System.Drawing.Point(1240, 215);
+            this.btnHuy.Location = new System.Drawing.Point(1240, 196);
             this.btnHuy.Name = "btnHuy";
             this.btnHuy.Size = new System.Drawing.Size(176, 43);
             this.btnHuy.TabIndex = 2;
@@ -127,7 +129,7 @@
             // 
             // btnGhi
             // 
-            this.btnGhi.Location = new System.Drawing.Point(1240, 148);
+            this.btnGhi.Location = new System.Drawing.Point(1240, 119);
             this.btnGhi.Name = "btnGhi";
             this.btnGhi.Size = new System.Drawing.Size(176, 43);
             this.btnGhi.TabIndex = 3;
@@ -144,7 +146,7 @@
             this.btnXoa.TabIndex = 4;
             this.btnXoa.Text = "Xóa người dùng";
             this.btnXoa.UseVisualStyleBackColor = true;
-            this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
+            this.btnXoa.Click += new System.EventHandler(this.btn_Xoa_Click);
             // 
             // btnSua
             // 
@@ -205,7 +207,7 @@
             this.txtPassword.Name = "txtPassword";
             this.txtPassword.Size = new System.Drawing.Size(589, 33);
             this.txtPassword.TabIndex = 11;
-            this.txtPassword.TextChanged += new System.EventHandler(this.txtPassword_TextChanged);
+            this.txtPassword.UseSystemPasswordChar = true;
             // 
             // txtUsername
             // 
@@ -224,7 +226,7 @@
             // lblError
             // 
             this.lblError.AutoSize = true;
-            this.lblError.Location = new System.Drawing.Point(77, 320);
+            this.lblError.Location = new System.Drawing.Point(36, 362);
             this.lblError.Name = "lblError";
             this.lblError.Size = new System.Drawing.Size(134, 25);
             this.lblError.TabIndex = 14;
@@ -233,28 +235,46 @@
             // lblThongBao
             // 
             this.lblThongBao.AutoSize = true;
-            this.lblThongBao.Location = new System.Drawing.Point(1279, 320);
+            this.lblThongBao.Location = new System.Drawing.Point(1297, 362);
             this.lblThongBao.Name = "lblThongBao";
             this.lblThongBao.Size = new System.Drawing.Size(110, 25);
             this.lblThongBao.TabIndex = 15;
             this.lblThongBao.Text = "Số bản ghi ";
             // 
-            // btnThongKe
+            // label1
             // 
-            this.btnThongKe.Location = new System.Drawing.Point(1240, 84);
-            this.btnThongKe.Name = "btnThongKe";
-            this.btnThongKe.Size = new System.Drawing.Size(176, 43);
-            this.btnThongKe.TabIndex = 18;
-            this.btnThongKe.Text = "Thống kê";
-            this.btnThongKe.UseVisualStyleBackColor = true;
-            this.btnThongKe.Click += new System.EventHandler(this.btnThongKe_Click);
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(551, 353);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(90, 25);
+            this.label1.TabIndex = 19;
+            this.label1.Text = "Từ Khóa";
+            // 
+            // txtKeyword
+            // 
+            this.txtKeyword.Location = new System.Drawing.Point(663, 345);
+            this.txtKeyword.Name = "txtKeyword";
+            this.txtKeyword.Size = new System.Drawing.Size(339, 33);
+            this.txtKeyword.TabIndex = 20;
+            // 
+            // btnSearch
+            // 
+            this.btnSearch.Location = new System.Drawing.Point(1025, 344);
+            this.btnSearch.Name = "btnSearch";
+            this.btnSearch.Size = new System.Drawing.Size(176, 43);
+            this.btnSearch.TabIndex = 21;
+            this.btnSearch.Text = "Tìm Kiếm";
+            this.btnSearch.UseVisualStyleBackColor = true;
+            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
             // QLAccount
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(12F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(1495, 710);
-            this.Controls.Add(this.btnThongKe);
+            this.ClientSize = new System.Drawing.Size(1534, 780);
+            this.Controls.Add(this.btnSearch);
+            this.Controls.Add(this.txtKeyword);
+            this.Controls.Add(this.label1);
             this.Controls.Add(this.lblThongBao);
             this.Controls.Add(this.lblError);
             this.Controls.Add(this.txtLoainguoidung);
@@ -300,7 +320,9 @@
         private System.Windows.Forms.TextBox txtLoainguoidung;
         private System.Windows.Forms.Label lblError;
         private System.Windows.Forms.Label lblThongBao;
-        private System.Windows.Forms.Button btnThongKe;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.TextBox txtKeyword;
+        private System.Windows.Forms.Button btnSearch;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column2;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column3;
         private System.Windows.Forms.DataGridViewTextBoxColumn Column4;

@@ -48,14 +48,14 @@
             // 
             // txtSDT
             // 
-            this.txtSDT.Location = new System.Drawing.Point(907, 280);
+            this.txtSDT.Location = new System.Drawing.Point(907, 388);
             this.txtSDT.Name = "txtSDT";
             this.txtSDT.Size = new System.Drawing.Size(232, 33);
             this.txtSDT.TabIndex = 55;
             // 
             // txtDiachi
             // 
-            this.txtDiachi.Location = new System.Drawing.Point(907, 344);
+            this.txtDiachi.Location = new System.Drawing.Point(907, 452);
             this.txtDiachi.Name = "txtDiachi";
             this.txtDiachi.Size = new System.Drawing.Size(232, 33);
             this.txtDiachi.TabIndex = 54;
@@ -63,7 +63,7 @@
             // lblSDT
             // 
             this.lblSDT.AutoSize = true;
-            this.lblSDT.Location = new System.Drawing.Point(784, 283);
+            this.lblSDT.Location = new System.Drawing.Point(784, 391);
             this.lblSDT.Name = "lblSDT";
             this.lblSDT.Size = new System.Drawing.Size(66, 25);
             this.lblSDT.TabIndex = 53;
@@ -72,7 +72,7 @@
             // lblDiachi
             // 
             this.lblDiachi.AutoSize = true;
-            this.lblDiachi.Location = new System.Drawing.Point(784, 347);
+            this.lblDiachi.Location = new System.Drawing.Point(784, 455);
             this.lblDiachi.Name = "lblDiachi";
             this.lblDiachi.Size = new System.Drawing.Size(88, 25);
             this.lblDiachi.TabIndex = 52;
@@ -80,7 +80,7 @@
             // 
             // txtMasv
             // 
-            this.txtMasv.Location = new System.Drawing.Point(503, 156);
+            this.txtMasv.Location = new System.Drawing.Point(503, 264);
             this.txtMasv.Name = "txtMasv";
             this.txtMasv.Size = new System.Drawing.Size(232, 33);
             this.txtMasv.TabIndex = 51;
@@ -88,7 +88,7 @@
             // lblMasv
             // 
             this.lblMasv.AutoSize = true;
-            this.lblMasv.Location = new System.Drawing.Point(337, 159);
+            this.lblMasv.Location = new System.Drawing.Point(337, 267);
             this.lblMasv.Name = "lblMasv";
             this.lblMasv.Size = new System.Drawing.Size(137, 25);
             this.lblMasv.TabIndex = 50;
@@ -96,28 +96,28 @@
             // 
             // txtNgaysinh
             // 
-            this.txtNgaysinh.Location = new System.Drawing.Point(503, 280);
+            this.txtNgaysinh.Location = new System.Drawing.Point(503, 388);
             this.txtNgaysinh.Name = "txtNgaysinh";
             this.txtNgaysinh.Size = new System.Drawing.Size(232, 33);
             this.txtNgaysinh.TabIndex = 47;
             // 
             // txtGioitinh
             // 
-            this.txtGioitinh.Location = new System.Drawing.Point(907, 155);
+            this.txtGioitinh.Location = new System.Drawing.Point(907, 263);
             this.txtGioitinh.Name = "txtGioitinh";
             this.txtGioitinh.Size = new System.Drawing.Size(232, 33);
             this.txtGioitinh.TabIndex = 46;
             // 
             // txtCmnd
             // 
-            this.txtCmnd.Location = new System.Drawing.Point(907, 219);
+            this.txtCmnd.Location = new System.Drawing.Point(907, 327);
             this.txtCmnd.Name = "txtCmnd";
             this.txtCmnd.Size = new System.Drawing.Size(232, 33);
             this.txtCmnd.TabIndex = 45;
             // 
             // txtHoten
             // 
-            this.txtHoten.Location = new System.Drawing.Point(503, 216);
+            this.txtHoten.Location = new System.Drawing.Point(503, 324);
             this.txtHoten.Name = "txtHoten";
             this.txtHoten.Size = new System.Drawing.Size(232, 33);
             this.txtHoten.TabIndex = 44;
@@ -125,7 +125,7 @@
             // lblNgaysinh
             // 
             this.lblNgaysinh.AutoSize = true;
-            this.lblNgaysinh.Location = new System.Drawing.Point(337, 283);
+            this.lblNgaysinh.Location = new System.Drawing.Point(337, 391);
             this.lblNgaysinh.Name = "lblNgaysinh";
             this.lblNgaysinh.Size = new System.Drawing.Size(112, 25);
             this.lblNgaysinh.TabIndex = 43;
@@ -134,7 +134,7 @@
             // lblGioitinh
             // 
             this.lblGioitinh.AutoSize = true;
-            this.lblGioitinh.Location = new System.Drawing.Point(784, 158);
+            this.lblGioitinh.Location = new System.Drawing.Point(784, 266);
             this.lblGioitinh.Name = "lblGioitinh";
             this.lblGioitinh.Size = new System.Drawing.Size(102, 25);
             this.lblGioitinh.TabIndex = 42;
@@ -143,7 +143,7 @@
             // lblCmnd
             // 
             this.lblCmnd.AutoSize = true;
-            this.lblCmnd.Location = new System.Drawing.Point(784, 222);
+            this.lblCmnd.Location = new System.Drawing.Point(784, 330);
             this.lblCmnd.Name = "lblCmnd";
             this.lblCmnd.Size = new System.Drawing.Size(76, 25);
             this.lblCmnd.TabIndex = 41;
@@ -152,7 +152,7 @@
             // lblHoten
             // 
             this.lblHoten.AutoSize = true;
-            this.lblHoten.Location = new System.Drawing.Point(337, 219);
+            this.lblHoten.Location = new System.Drawing.Point(337, 327);
             this.lblHoten.Name = "lblHoten";
             this.lblHoten.Size = new System.Drawing.Size(82, 25);
             this.lblHoten.TabIndex = 40;
@@ -160,7 +160,7 @@
             // 
             // btnSignup
             // 
-            this.btnSignup.Location = new System.Drawing.Point(642, 450);
+            this.btnSignup.Location = new System.Drawing.Point(642, 558);
             this.btnSignup.Name = "btnSignup";
             this.btnSignup.Size = new System.Drawing.Size(184, 60);
             this.btnSignup.TabIndex = 56;
@@ -170,7 +170,7 @@
             // 
             // groupBox1
             // 
-            this.groupBox1.Location = new System.Drawing.Point(316, 106);
+            this.groupBox1.Location = new System.Drawing.Point(316, 214);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Size = new System.Drawing.Size(845, 310);
             this.groupBox1.TabIndex = 57;
@@ -201,7 +201,7 @@
             this.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "ĐkyPhong";
-            this.Text = "ĐkyPhong";
+            this.Text = "Đăng Ký Phòng Cho Sinh Viên";
             this.Load += new System.EventHandler(this.ĐkyPhong_Load);
             this.ResumeLayout(false);
             this.PerformLayout();

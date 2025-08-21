@@ -110,7 +110,7 @@
             this.mnuLogout.BackColor = System.Drawing.Color.Silver;
             this.mnuLogout.Image = ((System.Drawing.Image)(resources.GetObject("mnuLogout.Image")));
             this.mnuLogout.Name = "mnuLogout";
-            this.mnuLogout.Size = new System.Drawing.Size(270, 38);
+            this.mnuLogout.Size = new System.Drawing.Size(254, 38);
             this.mnuLogout.Text = "Đăng xuất";
             this.mnuLogout.Click += new System.EventHandler(this.mnuLogout_Click);
             // 
@@ -244,7 +244,7 @@
             this.mnuStatisticalroom.BackColor = System.Drawing.Color.Silver;
             this.mnuStatisticalroom.Image = ((System.Drawing.Image)(resources.GetObject("mnuStatisticalroom.Image")));
             this.mnuStatisticalroom.Name = "mnuStatisticalroom";
-            this.mnuStatisticalroom.Size = new System.Drawing.Size(324, 38);
+            this.mnuStatisticalroom.Size = new System.Drawing.Size(419, 38);
             this.mnuStatisticalroom.Text = "Thống kê phí phòng";
             this.mnuStatisticalroom.Click += new System.EventHandler(this.mnuStatisticFeeRoom_Click);
             // 
@@ -253,7 +253,7 @@
             this.mnuOpinion.BackColor = System.Drawing.Color.Silver;
             this.mnuOpinion.Image = ((System.Drawing.Image)(resources.GetObject("mnuOpinion.Image")));
             this.mnuOpinion.Name = "mnuOpinion";
-            this.mnuOpinion.Size = new System.Drawing.Size(324, 38);
+            this.mnuOpinion.Size = new System.Drawing.Size(419, 38);
             this.mnuOpinion.Text = "Ý kiến từ sinh viên";
             this.mnuOpinion.Click += new System.EventHandler(this.mnuOpinion_Click);
             // 
@@ -262,8 +262,8 @@
             this.mnuSignuproom.BackColor = System.Drawing.Color.Silver;
             this.mnuSignuproom.Image = ((System.Drawing.Image)(resources.GetObject("mnuSignuproom.Image")));
             this.mnuSignuproom.Name = "mnuSignuproom";
-            this.mnuSignuproom.Size = new System.Drawing.Size(324, 38);
-            this.mnuSignuproom.Text = "Đăng ký phòng";
+            this.mnuSignuproom.Size = new System.Drawing.Size(419, 38);
+            this.mnuSignuproom.Text = "Đăng ký phòng cho Sinh Viên";
             this.mnuSignuproom.Click += new System.EventHandler(this.mnuSignuproom_Click);
             // 
             // mnuRoom

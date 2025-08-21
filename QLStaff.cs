@@ -507,7 +507,7 @@ namespace Nhom6_QuanLyKyTucXa
         {
             try
             {
-                sql = @"SELECT * FROM NhanVien 
+                sql = @"SELECT * FROM NhanVien
                 WHERE nv_id LIKE N'%" + keyword + @"%' 
                    OR ho_ten LIKE N'%" + keyword + @"%' 
                    OR ngay_sinh LIKE N'%" + keyword + @"%'

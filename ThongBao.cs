@@ -467,5 +467,7 @@ namespace Nhom6_QuanLyKyTucXa
 
             ExportFile(dateTable, "Danh sach thong bao", "DANH SÁCH THÔNG BÁO ");
         }
+
+       
     }
 }

@@ -102,10 +102,8 @@ namespace Nhom6_QuanLyKyTucXa
 
         private void mnuLogout_Click(object sender, EventArgs e)
         {
-            this.Close(); 
-            Form1 fn = new Form1();
-            fn.Show();
-            
+            this.Close(); // Đóng frmMain
+            Application.Restart();
         }
 
         private void mnuQLAccount_Click(object sender, EventArgs e)

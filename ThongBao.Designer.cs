@@ -58,7 +58,7 @@
             // lblkeyword
             // 
             this.lblkeyword.AutoSize = true;
-            this.lblkeyword.Location = new System.Drawing.Point(342, 170);
+            this.lblkeyword.Location = new System.Drawing.Point(342, 209);
             this.lblkeyword.Name = "lblkeyword";
             this.lblkeyword.Size = new System.Drawing.Size(98, 25);
             this.lblkeyword.TabIndex = 101;
@@ -66,18 +66,19 @@
             // 
             // btnSearch
             // 
-            this.btnSearch.Location = new System.Drawing.Point(666, 163);
+            this.btnSearch.Location = new System.Drawing.Point(739, 201);
             this.btnSearch.Name = "btnSearch";
             this.btnSearch.Size = new System.Drawing.Size(154, 38);
             this.btnSearch.TabIndex = 100;
             this.btnSearch.Text = "Tìm kiếm";
             this.btnSearch.UseVisualStyleBackColor = true;
+            this.btnSearch.Click += new System.EventHandler(this.btnSearch_Click);
             // 
             // txtkeyword
             // 
-            this.txtkeyword.Location = new System.Drawing.Point(446, 167);
+            this.txtkeyword.Location = new System.Drawing.Point(446, 201);
             this.txtkeyword.Name = "txtkeyword";
-            this.txtkeyword.Size = new System.Drawing.Size(198, 33);
+            this.txtkeyword.Size = new System.Drawing.Size(277, 33);
             this.txtkeyword.TabIndex = 99;
             // 
             // btnThongKe
@@ -92,15 +93,15 @@
             // 
             // txtNoidung
             // 
-            this.txtNoidung.Location = new System.Drawing.Point(638, 19);
+            this.txtNoidung.Location = new System.Drawing.Point(575, 19);
             this.txtNoidung.Name = "txtNoidung";
-            this.txtNoidung.Size = new System.Drawing.Size(232, 33);
+            this.txtNoidung.Size = new System.Drawing.Size(318, 33);
             this.txtNoidung.TabIndex = 93;
             // 
             // lblNoidung
             // 
             this.lblNoidung.AutoSize = true;
-            this.lblNoidung.Location = new System.Drawing.Point(515, 22);
+            this.lblNoidung.Location = new System.Drawing.Point(465, 22);
             this.lblNoidung.Name = "lblNoidung";
             this.lblNoidung.Size = new System.Drawing.Size(105, 25);
             this.lblNoidung.TabIndex = 91;
@@ -134,7 +135,7 @@
             // lblThongBao
             // 
             this.lblThongBao.AutoSize = true;
-            this.lblThongBao.Location = new System.Drawing.Point(68, 176);
+            this.lblThongBao.Location = new System.Drawing.Point(1067, 217);
             this.lblThongBao.Name = "lblThongBao";
             this.lblThongBao.Size = new System.Drawing.Size(110, 25);
             this.lblThongBao.TabIndex = 87;
@@ -143,7 +144,7 @@
             // lblError
             // 
             this.lblError.AutoSize = true;
-            this.lblError.Location = new System.Drawing.Point(68, 137);
+            this.lblError.Location = new System.Drawing.Point(136, 217);
             this.lblError.Name = "lblError";
             this.lblError.Size = new System.Drawing.Size(134, 25);
             this.lblError.TabIndex = 86;
@@ -167,7 +168,7 @@
             // 
             // btnSua
             // 
-            this.btnSua.Location = new System.Drawing.Point(917, 77);
+            this.btnSua.Location = new System.Drawing.Point(969, 80);
             this.btnSua.Name = "btnSua";
             this.btnSua.Size = new System.Drawing.Size(176, 43);
             this.btnSua.TabIndex = 77;
@@ -177,19 +178,19 @@
             // 
             // btnXoa
             // 
-            this.btnXoa.Location = new System.Drawing.Point(917, 136);
+            this.btnXoa.Location = new System.Drawing.Point(969, 139);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(176, 43);
             this.btnXoa.TabIndex = 76;
-            this.btnXoa.Text = "Xóa sinh viên";
+            this.btnXoa.Text = "Xóa thông tin";
             this.btnXoa.UseVisualStyleBackColor = true;
             this.btnXoa.Click += new System.EventHandler(this.btnXoa_Click);
             // 
             // btnGhi
             // 
-            this.btnGhi.Location = new System.Drawing.Point(1120, 20);
+            this.btnGhi.Location = new System.Drawing.Point(1174, 20);
             this.btnGhi.Name = "btnGhi";
-            this.btnGhi.Size = new System.Drawing.Size(230, 43);
+            this.btnGhi.Size = new System.Drawing.Size(176, 43);
             this.btnGhi.TabIndex = 75;
             this.btnGhi.Text = "Ghi thông tin";
             this.btnGhi.UseVisualStyleBackColor = true;
@@ -207,7 +208,7 @@
             // 
             // btnThem
             // 
-            this.btnThem.Location = new System.Drawing.Point(917, 20);
+            this.btnThem.Location = new System.Drawing.Point(969, 23);
             this.btnThem.Name = "btnThem";
             this.btnThem.Size = new System.Drawing.Size(176, 43);
             this.btnThem.TabIndex = 73;
